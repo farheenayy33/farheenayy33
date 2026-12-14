@@ -77,7 +77,7 @@ Mern Stack Developer • Software Engineering Student • Machine Learning Engin
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" height="30" alt="Redux" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" height="30" alt="jQuery" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="Tailwind CSS" />&nbsp;&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" height="30" alt="Bootstrap" /><br/><br/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" height="30" alt="Bootstrap" />
 <!-- Backend Development -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" height="30" alt="Express.js" />&nbsp;&nbsp;
@@ -86,9 +86,6 @@ Mern Stack Developer • Software Engineering Student • Machine Learning Engin
 <img src="https://cdn.simpleicons.org/reactquery/FF4154" height="30" alt="TanStack Query" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/jsonwebtokens/000000" height="30" alt="JWT" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/ejs" height="30" alt="EJS" />
-
-<br/><br/>
-
 <!-- Deployment & Development Tools -->
 <img src="https://cdn.simpleicons.org/vercel/000000" height="30" alt="Vercel" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/netlify/00C7B7" height="30" alt="Netlify" />&nbsp;&nbsp;
