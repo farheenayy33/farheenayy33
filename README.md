@@ -78,7 +78,6 @@ Mern Stack Developer • Software Engineering Student • Machine Learning Engin
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" height="30" alt="jQuery" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="Tailwind CSS" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" height="30" alt="Bootstrap" />
-<!-- Backend Development -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" height="30" alt="Node.js" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" height="30" alt="Express.js" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="30" alt="MongoDB" />&nbsp;&nbsp;
@@ -86,17 +85,12 @@ Mern Stack Developer • Software Engineering Student • Machine Learning Engin
 <img src="https://cdn.simpleicons.org/reactquery/FF4154" height="30" alt="TanStack Query" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/jsonwebtokens/000000" height="30" alt="JWT" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/ejs" height="30" alt="EJS" />
-<!-- Deployment & Development Tools -->
 <img src="https://cdn.simpleicons.org/vercel/000000" height="30" alt="Vercel" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/netlify/00C7B7" height="30" alt="Netlify" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="30" alt="Git" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="30" alt="GitHub" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="30" alt="VS Code" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg" height="30" alt="Postman" />
-
-<br/><br/>
-
-<!-- Python & Data Science -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="30" alt="Python" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="30" alt="NumPy" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="30" alt="Pandas" />&nbsp;&nbsp;
@@ -104,17 +98,9 @@ Mern Stack Developer • Software Engineering Student • Machine Learning Engin
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" height="30" alt="Seaborn" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/plotly/3F4F75" height="30" alt="Plotly" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" height="30" alt="OpenCV" />
-
-<br/><br/>
-
-<!-- Machine Learning & Deep Learning -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="30" alt="Scikit-learn" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="30" alt="TensorFlow" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg" height="30" alt="Keras" />
-
-<br/><br/>
-
-<!-- Data Science Platforms -->
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" height="30" alt="Anaconda" />&nbsp;&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" height="30" alt="Jupyter" />&nbsp;&nbsp;
 <img src="https://cdn.simpleicons.org/kaggle/20BEFF" height="30" alt="Kaggle" />
